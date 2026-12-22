@@ -197,7 +197,7 @@ async function movePlayer(steps) {
     const categoryPosition = getCategoryAtPosition(player.position);
     console.log(categoryPosition)
 
-
+    // jos käytät ulkoista fetch pyyntöä -- tätä kohtaa ei tarvita
     const question = getLocalQuestion(categoryPosition.id);
     console.log(question);
     console.log(question.question);
