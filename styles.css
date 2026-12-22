@@ -1,0 +1,190 @@
+body {
+    margin: 0, 3rem;
+    text-align: center;
+    user-select: none;
+}
+
+.game-header {
+    text-align: center;
+    background-color: rgb(210, 215, 133);
+    border-radius: 1rem;
+    padding: 1rem;
+
+}
+
+h1 {
+    color: green;
+    font-size: 2rem;
+    font-family: permanent marker;
+
+}
+
+p {
+    color: rgb(19, 163, 19);
+    font-family: permanent marker;
+}
+
+.status-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    font-family: permanent marker;
+    color: green;
+}
+
+img {
+    width: 15rem;
+    height: 15rem;
+}
+
+.player-card,
+.turn-panel {
+    background-color: rgb(182, 215, 133);
+    border-radius: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 2px solid white;
+    margin: 1px;
+}
+
+button {
+    background-color: whitesmoke;
+    color: green;
+    font-size: 0.8rem;
+    font-family: permanent marker;
+    border-radius: 1rem;
+    border: 2px solid whitesmoke;
+    padding: 0.5rem;
+
+}
+
+.dice {
+    background-color: whitesmoke;
+    display: grid;
+    width: 5rem;
+    height: 5rem;
+    place-items: center;
+    border-radius: 1rem;
+    border: 2px solid whitesmoke;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0.6rem auto;
+
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(4, 70px);
+    gap: 0.5rem;
+    padding: 0.75rem;
+    background-color: whitesmoke;
+    border-radius: 1rem;
+    color: whitesmoke;
+
+}
+
+/*article {
+    background-color: whitesmoke;
+    color: green;
+    font-size: 0.8rem;
+    font-family: permanent marker;
+    border-radius: 1rem;
+    border: 2px solid whitesmoke;
+    padding: 0.5rem;
+}*/
+.square {
+    position: relative;
+    display: grid;
+
+    background-color: green;
+}
+
+[data-category="maantieto"] {
+    background-color: blueviolet;
+}
+
+[data-category="yleistieto"] {
+    background-color: rgb(159, 151, 0);
+}
+
+[data-category="historia"] {
+    background-color: brown;
+}
+
+[data-category="nippelitieto"] {
+    background-color: chocolate;
+}
+
+[data-category="tiede"] {
+    background-color: cadetblue;
+}
+
+[data-category="urheilu"] {
+    background-color: cornflowerblue;
+}
+
+
+.token {
+    position: absolute;
+    right: 0.3rem;
+    bottom: 0.3rem;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+}
+
+.player-token {
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.489);
+    background-color: transparent;
+}
+
+.ai-token {
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.489);
+    background-color: transparent;
+}
+
+.q-panel {
+    margin-top: 1rem;
+    padding: 1.2rem;
+    border-radius: 1rem;
+    background-color: whitesmoke;
+}
+
+.hidden {
+    display: none;
+}
+
+.answers {
+    display: grid;
+    gap: 0.7rem;
+    margin-top: 1rem;
+}
+
+.answer-button {
+    padding: 0.8rem;
+    background-color: rgb(177, 216, 118);
+    color: green;
+    border: 2px solid green;
+    border-radius: 0.7rem;
+    cursor: pointer;
+}
+
+.answer-button:hover {
+    background-color: rgb(144, 184, 85);
+}
+
+.answer-button.correct {
+    border-color: green;
+    background-color: rgb(92, 134, 92);
+}
+
+.answer-button.incorrect {
+    border-color: red;
+    background-color: rgb(255, 75, 75);
+}
+
+.answer-button:disabled {
+    opacity: 1;
+    cursor: default;
+}

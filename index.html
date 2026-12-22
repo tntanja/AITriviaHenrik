@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tekoäly Trivial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Permanent+Marker&display=swap"
+        rel="stylesheet">
+    <!-- Kommentti poistettu kysymykset.js ympäriltä -->
+    <script src="kysymykset.js" defer></script>
+    <script src="game.js" defer></script>
+</head>
+
+<body>
+    <header class="game-header">
+        <h1> Tekoäly Trivial </h1>
+        <p> Pelaa mukautettavaa tekoälyä vastaan ja kerää kaikki kuusi aihealuetta! </p>
+    </header>
+
+    <selection class="status-panel">
+
+        <article class="player-card">
+            <h2> Pelaaja </h2>
+            <img src="Hahmo1.svg" alt="pelaajan kuva">
+            <p> Kerätyt aihealueet:
+                <strong id="player-category-count"> 0 / 6 </strong>
+            </p>
+            <div id="player-categories" class="q-panel"> Aihealue osiot </div>
+            <section id="player-q-panel" class="q-panel hidden">
+                <p id="player-q-category"> Aihealue </p>
+                <h2 id="player-q-text"> Kysymys </h2>
+                <div id="player-answers" class="answers"></div>
+                <p id="player-feedback"></p>
+            </section>
+        </article>
+
+        <!-- pelilauta -->
+        <section class="turn-panel">
+            <p> Vuorossa </p>
+            <h2 id="turn-name"> Pelaaja </h2>
+
+            <div id="dice" class="dice"> 4 </div>
+            <div id="board" class="board"></div>
+            <br>
+            <button id="new-game-button"> Uusi peli </button>
+        </section>
+
+        <article class="player-card">
+            <h2> Tekoäly </h2>
+            <select id="ai-level">
+                <option value="aloittelija">Aloittelija</option>
+                <option value="keskitaso" selected>Keskitaso</option>
+                <option value="asiantuntija">Asiantuntija</option>
+            </select>
+            <br>
+
+            <br>
+            <img src="Tekoäly.svg" alt="tekoälyn kuva">
+            <p> Kerätyt aihealueet:
+                <strong id="ai-category-count"> 0 / 6 </strong>
+            </p>
+            <div id="ai-categories" class="q-panel"> Aihealue osiot </div>
+            <section id="ai-q-panel" class="q-panel">
+                <p id="ai-q-category"> Aihealue </p>
+                <h2 id="ai-q-text"> Kysymys </h2>
+                <div id="ai-answers" class="answers"></div>
+                <p id="ai-feedback"></p>
+            </section>
+        </article>
+
+    </selection>
+
+
+</body>
+
+</html>
