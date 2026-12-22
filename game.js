@@ -200,16 +200,16 @@ async function movePlayer(steps) {
     console.log(question);
     console.log(question.question);
 
-    // lisätty.. jos käytetään vain omaa kysymykset.js tiedostoa, ei tarvita try-catch menetelmää
-    showPlayerQuestion(question, categoryPosition);
-
-
-    // kortti näkyviin heti, ennen kuin odotetaan nettiä
+    // kortti näkyviin heti, ennen kuin odotetaan nettiä --> poistaa vanhat tiedot
     playerQuestionUI.panel.classList.remove("hidden");
     playerQuestionUI.category.textContent = categoryPosition.name;
     playerQuestionUI.text.textContent = "Haetaan uutta kysymystä...";
     playerQuestionUI.answers.innerHTML = "";
     playerQuestionUI.feedback.textContent = "";
+
+    // lisätty.. jos käytetään vain omaa kysymykset.js tiedostoa, ei tarvita try-catch menetelmää
+    showPlayerQuestion(question, categoryPosition);
+
 
     // yritä try kohtaa, jos ei onnistu - tee catch kohta
     // try {
