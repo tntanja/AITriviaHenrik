@@ -110,8 +110,10 @@ const gameState = {
 }
 
 let canRollDice = true;
+
 // Ei tarvita ollenkaan --> käyttää noppaa heittoihin
 // const rollButton = document.querySelector("#roll-button");
+
 const diceElement = document.querySelector("#dice");
 
 diceElement.addEventListener("click", rollDice);
